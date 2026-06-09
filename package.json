@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-omdbapi",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Open Movie Database. The OMDb API is a free web service to obtain movie information, all content and images on the site are contributed and maintained by our users",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-omdbapi",
@@ -11,7 +11,7 @@
     "n8n-community-node-package",
     "openapi",
     "swagger",
-    "api",
+    "API",
     "automation",
     "workflow",
     "omdbapi"

@@ -8,7 +8,7 @@ import type {
 export class OmdbapiApi implements ICredentialType {
 	name = 'N8nDevOmdbapiApi';
 
-	displayName = 'omdbapi API';
+	displayName = 'Omdbapi';
 
 	icon: Icon = { light: 'file:../nodes/Omdbapi/omdbapi.png', dark: 'file:../nodes/Omdbapi/omdbapi.dark.png' };
 
@@ -22,7 +22,7 @@ export class OmdbapiApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'https://api.example.com',
-			description: 'The base URL of your omdbapi API server',
+			description: 'The base URL of your Omdbapi server',
 		},
 		{
 			displayName: 'API Key',

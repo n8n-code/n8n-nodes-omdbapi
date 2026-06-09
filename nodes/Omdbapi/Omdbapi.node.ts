@@ -3,14 +3,14 @@ import { NodeConnectionTypes, type INodeType, type INodeTypeDescription } from '
 
 export class Omdbapi implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'omdbapi',
+		displayName: 'Omdbapi',
 		name: 'N8nDevOmdbapi',
 		icon: { light: 'file:./omdbapi.png', dark: 'file:./omdbapi.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'Open Movie Database. The OMDb API is a free web service to obtain movie information, all content and images on the site are contributed and maintained by our users',
-		defaults: { name: 'omdbapi' },
+		defaults: { name: 'Omdbapi' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],
